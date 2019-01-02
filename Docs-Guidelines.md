@@ -2,7 +2,7 @@
 
 When a programming concept appears in text, it should be treated as a regular word without special capitalization. For example:
 
-- Right: First, create a class.
+- Correct: First, create a class.
 - Wrong: First, create a Class.
 
 When a name is used to refer to something specific that appears in a program, it should be formatted as inline code:
